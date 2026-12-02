@@ -1,0 +1,12 @@
+# Настройки публикации «Рабочий кабинет» для Streamlit Community Cloud.
+# Секретов здесь нет и быть не должно: данные хранятся только в сеансе пользователя.
+
+[theme]
+base = "light"
+primaryColor = "#72539C"
+backgroundColor = "#F5F6FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#263043"
+
+[browser]
+gatherUsageStats = false
