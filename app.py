@@ -15,9 +15,17 @@
 from __future__ import annotations
 
 import html
+import sys
 from datetime import date, time, timedelta
+from pathlib import Path
 
 import streamlit as st
+
+# Гарантируем доступность пакета src при любом способе запуска
+# (локально, из подпапки, на Streamlit Cloud).
+_ROOT = Path(__file__).resolve().parent
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
 
 from src.ingest import parse_workbook
 from src.model import (
