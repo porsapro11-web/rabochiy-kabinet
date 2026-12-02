@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+data_input/
+design_reference/
+exports/
+backups/
